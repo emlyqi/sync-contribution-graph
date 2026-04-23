@@ -1,4 +1,4 @@
-# sync-hh
+# sync-contribution-graph
 
 Generates empty commits on your repo so your GitHub contribution graph mirrors another account's — useful if you want your work GitHub activity reflected on your personal profile.
 
@@ -6,7 +6,7 @@ Generates empty commits on your repo so your GitHub contribution graph mirrors a
 
 ## Usage
 
-1. [Use this repo as a template](https://github.com/emlyqi/sync-hh/generate) to create a new repo.
+1. [Use this repo as a template](https://github.com/emlyqi/sync-contribution-graph/generate) to create a new repo.
 2. Clone it locally and `cd` in.
 3. Install deps — requires Node.js 18+:
    ```

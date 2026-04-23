@@ -1,5 +1,5 @@
 {
-  "name": "sync-hh",
+  "name": "sync-contribution-graph",
   "type": "module",
   "version": "2.1.0",
   "description": "Generates empty commits to match contributions from other public GitHub accounts.",
