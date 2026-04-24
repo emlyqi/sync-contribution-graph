@@ -1,8 +1,6 @@
 # sync-contribution-graph
 
-Generates empty commits on your repo so your GitHub contribution graph mirrors another account's — useful if you want your work GitHub activity reflected on your personal profile.
-
-![GitHub contribution graph with various shades of green](img/cover-photo.png)
+Generates empty commits on your repo so your GitHub contribution graph mirrors another account's (e.g. useful if you want your work GitHub activity reflected on your personal profile).
 
 ## Usage
 
